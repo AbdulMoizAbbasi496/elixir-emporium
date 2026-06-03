@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "elixir-emporium",
+  "compatibility_date": "2026-06-03",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "Elixir Emporium"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
